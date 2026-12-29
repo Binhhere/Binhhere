@@ -1,28 +1,22 @@
-# Hi, I'm Binh.
+# Binh.
 
-**I build practical software across applied AI, full-stack engineering, mobile apps, and algorithms.**
+**Building at the intersection of software, AI, and design.**
 
-## Selected projects
+A collection of projects, practical experiments, and things learned by building.
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/Binhhere/Interdisciplinary-Community-Project"><img src="assets/ild.svg" width="60" alt="iLD Together icon"><br><strong>iLD Together</strong></a><br>Internal communications & AI policy portal<br><sub>Full-stack · RAG</sub><br><br></td>
-<td width="50%" valign="top"><a href="https://github.com/Binhhere/MedDroid-Alpha85"><img src="assets/meddroid.svg" width="60" alt="MedDroid Alpha85 icon"><br><strong>MedDroid Alpha85</strong></a><br>Offline clinical AI research & evaluation<br><sub>Python · GGUF</sub><br><br></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/Binhhere/spatial-block-compressor"><img src="assets/compression.svg" width="60" alt="Spatial Block Compressor icon"><br><strong>Spatial Block Compressor</strong></a><br>Lossless 2D/3D spatial partitioning<br><sub>Java · Algorithms</sub><br><br></td>
-<td width="50%" valign="top"><a href="https://github.com/Binhhere/SOHE_V2"><img src="assets/sohe.svg" width="60" alt="SOHE icon"><br><strong>SOHE</strong></a><br>Herbal medicine & clinic workflows<br><sub>Rust · React</sub><br><br></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/Binhhere/pestco-ai-lead-automation"><img src="assets/pestco.svg" width="60" alt="PestCo Lead Automation icon"><br><strong>PestCo Lead Automation</strong></a><br>AI lead qualification & CRM workflow<br><sub>Next.js · Prisma</sub><br><br></td>
-<td width="50%" valign="top"><a href="https://github.com/Binhhere/etrelay-mobile-demo"><img src="assets/etrelay.svg" width="60" alt="Etrelay Mobile Demo icon"><br><strong>Etrelay Mobile Demo</strong></a><br>Rental operations & customer management<br><sub>Flutter · Express</sub><br><br></td>
-</tr>
-</table>
+## Selected work
 
-## Across the stack
+<p align="center"><a href="https://github.com/Binhhere/Interdisciplinary-Community-Project"><img width="49%" src="assets/card-ild.svg" alt="iLD Together — Internal communications &amp; AI policy"></a> <a href="https://github.com/Binhhere/MedDroid-Alpha85"><img width="49%" src="assets/card-meddroid.svg" alt="MedDroid Alpha85 — Offline clinical AI research"></a> </p>
 
-| Application | Data & services | Applied AI & algorithms |
-| --- | --- | --- |
-| Flutter · Dart · React · TypeScript | PostgreSQL · Supabase · Node.js · Rust | Python · Java · GGUF · Model evaluation |
+<p align="center"><a href="https://github.com/Binhhere/spatial-block-compressor"><img width="49%" src="assets/card-compression.svg" alt="Spatial Compressor — Lossless 2D and 3D partitions"></a> <a href="https://github.com/Binhhere/SOHE_V2"><img width="49%" src="assets/card-sohe.svg" alt="SOHE — Herbal medicine &amp; clinical tools"></a> </p>
 
-[Browse all repositories](https://github.com/Binhhere?tab=repositories) · *Trying to do better, Doc.*
+<p align="center"><a href="https://github.com/Binhhere/pestco-ai-lead-automation"><img width="49%" src="assets/card-pestco.svg" alt="PestCo Automation — AI lead qualification &amp; CRM"></a> <a href="https://github.com/Binhhere/etrelay-mobile-demo"><img width="49%" src="assets/card-etrelay.svg" alt="Etrelay — Rental operations mobile demo"></a> </p>
+
+### Toolkit
+
+**Flutter · React · TypeScript · Python · Java**  
+Rust · Node.js · PostgreSQL · Supabase · Local AI
+
+[Explore all repositories](https://github.com/Binhhere?tab=repositories)
+
+*Trying to do better, Doc.*
